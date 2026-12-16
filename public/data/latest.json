@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-15T16:45:42.443Z",
+  "generatedAt": "2026-12-16T10:11:26.583Z",
   "topics": [
     {
       "id": "autonomous-driving",
@@ -30,11 +30,11 @@
   "sources": {
     "github": {
       "status": "ok",
-      "asOf": "2026-12-15T16:45:42.443Z"
+      "asOf": "2026-12-16T10:11:26.583Z"
     },
     "huggingface": {
       "status": "ok",
-      "asOf": "2026-12-15T16:45:42.443Z"
+      "asOf": "2026-12-16T10:11:26.583Z"
     }
   },
   "items": [
@@ -63,9 +63,9 @@
         "ue4",
         "unreal-engine-4"
       ],
-      "updatedAt": "2026-12-15T14:09:06Z",
+      "updatedAt": "2026-12-16T09:53:59Z",
       "createdAt": "2017-10-24T09:06:23Z",
-      "stars": 14828,
+      "stars": 14836,
       "language": "C++",
       "topics": [
         "autonomous-driving"
@@ -75,9 +75,9 @@
         "self-driving",
         "autonomous vehicles"
       ],
-      "starGrowth": 13,
+      "starGrowth": 21,
       "growthDays": 2,
-      "score": 87.1
+      "score": 88.9
     },
     {
       "source": "github",
@@ -95,7 +95,7 @@
       ],
       "updatedAt": "2026-12-15T11:14:46Z",
       "createdAt": "2024-12-08T13:33:40Z",
-      "stars": 4768,
+      "stars": 4782,
       "language": "Jupyter Notebook",
       "topics": [
         "vla",
@@ -111,9 +111,9 @@
         "embodied agent",
         "具身智能"
       ],
-      "starGrowth": 15,
+      "starGrowth": 29,
       "growthDays": 2,
-      "score": 87
+      "score": 88.9
     },
     {
       "source": "huggingface",
@@ -137,124 +137,16 @@
       ],
       "updatedAt": "2026-12-11T17:20:31.000Z",
       "createdAt": "2026-12-10T13:37:26.000Z",
-      "likes": 451,
+      "likes": 519,
       "downloads": 1572,
-      "trendingScore": 311,
+      "trendingScore": 336,
       "topics": [
         "vla"
       ],
       "keywords": [
         "VLA"
       ],
-      "score": 87
-    },
-    {
-      "source": "github",
-      "kind": "repository",
-      "name": "AtsushiSakai/PythonRobotics",
-      "url": "https://github.com/AtsushiSakai/PythonRobotics",
-      "description": "Python sample codes and textbook for robotics algorithms.",
-      "tags": [
-        "algorithm",
-        "animation",
-        "autonomous-driving",
-        "autonomous-navigation",
-        "autonomous-vehicles",
-        "control",
-        "cvxpy",
-        "ekf",
-        "hacktoberfest",
-        "localization",
-        "mapping",
-        "path-planning",
-        "python",
-        "robot",
-        "robotics",
-        "slam"
-      ],
-      "updatedAt": "2026-12-14T20:02:13Z",
-      "createdAt": "2016-03-21T09:34:43Z",
-      "stars": 31125,
-      "language": "Python",
-      "topics": [
-        "autonomous-driving"
-      ],
-      "keywords": [
-        "autonomous driving",
-        "autonomous vehicles"
-      ],
-      "starGrowth": 15,
-      "growthDays": 2,
-      "score": 85.8
-    },
-    {
-      "source": "github",
-      "kind": "repository",
-      "name": "inspatio/InSpatio-R2S2R",
-      "url": "https://github.com/inspatio/InSpatio-R2S2R",
-      "description": "An open-source Real-to-Sim-to-Real system for robot manipulation, from workcell reconstruction and simulated demonstrations to real-robot deployment.",
-      "tags": [
-        "imitation-learning",
-        "isaac-sim",
-        "lerobot",
-        "mujoco",
-        "real2sim",
-        "real2sim2real",
-        "robot-learning",
-        "robot-manipulation",
-        "robotics",
-        "sim2real",
-        "vision-language-action"
-      ],
-      "updatedAt": "2026-12-15T07:19:26Z",
-      "createdAt": "2026-12-14T09:17:38Z",
-      "stars": 124,
-      "language": "Python",
-      "topics": [
-        "vla",
-        "embodied-ai"
-      ],
-      "keywords": [
-        "vision language action",
-        "robot learning",
-        "LeRobot"
-      ],
-      "starGrowth": 116,
-      "growthDays": 2,
-      "score": 84.4
-    },
-    {
-      "source": "github",
-      "kind": "repository",
-      "name": "HappyFox001/CleanJepa",
-      "url": "https://github.com/HappyFox001/CleanJepa",
-      "description": "Clean, minimal, pure-PyTorch JEPA & latent world models (LeWM, LpWM, I-JEPA, V-JEPA, DINO-WM) for ML researchers — zero framework bloat.",
-      "tags": [
-        "deep-learning",
-        "i-jepa",
-        "jepa",
-        "model-based-rl",
-        "python",
-        "pytorch",
-        "representation-learning",
-        "self-supervised-learning",
-        "v-jepa",
-        "vision-transformer",
-        "world-models"
-      ],
-      "updatedAt": "2026-12-15T15:03:54Z",
-      "createdAt": "2026-11-30T16:35:05Z",
-      "stars": 612,
-      "language": "Python",
-      "topics": [
-        "world-model"
-      ],
-      "keywords": [
-        "world models"
-      ],
-      "starGrowth": 121,
-      "growthDays": 2,
-      "score": 84.3
+      "score": 86.9
     },
     {
       "source": "github",
@@ -282,9 +174,9 @@
         "textbook",
         "tinyml"
       ],
-      "updatedAt": "2026-12-15T12:34:04Z",
+      "updatedAt": "2026-12-16T06:27:59Z",
       "createdAt": "2023-09-06T19:31:06Z",
-      "stars": 30484,
+      "stars": 30497,
       "language": "Python",
       "topics": [
         "embodied-ai"
@@ -292,9 +184,221 @@
       "keywords": [
         "embodied AI"
       ],
-      "starGrowth": 13,
+      "starGrowth": 26,
       "growthDays": 2,
-      "score": 83.8
+      "score": 86.2
+    },
+    {
+      "source": "github",
+      "kind": "repository",
+      "name": "AtsushiSakai/PythonRobotics",
+      "url": "https://github.com/AtsushiSakai/PythonRobotics",
+      "description": "Python sample codes and textbook for robotics algorithms.",
+      "tags": [
+        "algorithm",
+        "animation",
+        "autonomous-driving",
+        "autonomous-navigation",
+        "autonomous-vehicles",
+        "control",
+        "cvxpy",
+        "ekf",
+        "hacktoberfest",
+        "localization",
+        "mapping",
+        "path-planning",
+        "python",
+        "robot",
+        "robotics",
+        "slam"
+      ],
+      "updatedAt": "2026-12-14T20:02:13Z",
+      "createdAt": "2016-03-21T09:34:43Z",
+      "stars": 31128,
+      "language": "Python",
+      "topics": [
+        "autonomous-driving"
+      ],
+      "keywords": [
+        "autonomous driving",
+        "autonomous vehicles"
+      ],
+      "starGrowth": 18,
+      "growthDays": 2,
+      "score": 86
+    },
+    {
+      "source": "github",
+      "kind": "repository",
+      "name": "inspatio/InSpatio-R2S2R",
+      "url": "https://github.com/inspatio/InSpatio-R2S2R",
+      "description": "An open-source Real-to-Sim-to-Real system for robot manipulation, from workcell reconstruction and simulated demonstrations to real-robot deployment.",
+      "tags": [
+        "imitation-learning",
+        "isaac-sim",
+        "lerobot",
+        "mujoco",
+        "real2sim",
+        "real2sim2real",
+        "robot-learning",
+        "robot-manipulation",
+        "robotics",
+        "sim2real",
+        "vision-language-action"
+      ],
+      "updatedAt": "2026-12-15T07:19:26Z",
+      "createdAt": "2026-12-14T09:17:38Z",
+      "stars": 156,
+      "language": "Python",
+      "topics": [
+        "vla",
+        "embodied-ai"
+      ],
+      "keywords": [
+        "vision language action",
+        "robot learning",
+        "LeRobot"
+      ],
+      "starGrowth": 148,
+      "growthDays": 2,
+      "score": 85.4
+    },
+    {
+      "source": "github",
+      "kind": "repository",
+      "name": "HappyFox001/CleanJepa",
+      "url": "https://github.com/HappyFox001/CleanJepa",
+      "description": "Clean, minimal, pure-PyTorch JEPA & latent world models (LeWM, LpWM, I-JEPA, V-JEPA, DINO-WM) for ML researchers — zero framework bloat.",
+      "tags": [
+        "deep-learning",
+        "i-jepa",
+        "jepa",
+        "model-based-rl",
+        "python",
+        "pytorch",
+        "representation-learning",
+        "self-supervised-learning",
+        "v-jepa",
+        "vision-transformer",
+        "world-models"
+      ],
+      "updatedAt": "2026-12-16T05:15:33Z",
+      "createdAt": "2026-11-30T16:35:05Z",
+      "stars": 642,
+      "language": "Python",
+      "topics": [
+        "world-model"
+      ],
+      "keywords": [
+        "world models"
+      ],
+      "starGrowth": 151,
+      "growthDays": 2,
+      "score": 85.2
+    },
+    {
+      "source": "github",
+      "kind": "repository",
+      "name": "datawhalechina/dive-into-embodied-ai",
+      "url": "https://github.com/datawhalechina/dive-into-embodied-ai",
+      "description": "从零到一搭建一台具身智能机器人:深入强化学习、World-Model、VLA 等智能决策方法的工程落地,贯穿仿真环境、控制器、运动规划、感知系统等技能树模块,并在真实项目中跑通\"决策—控制—感知\"完整链路。",
+      "tags": [],
+      "updatedAt": "2026-12-15T21:47:47Z",
+      "createdAt": "2026-04-28T10:23:36Z",
+      "stars": 1075,
+      "language": "Python",
+      "topics": [
+        "world-model",
+        "vla",
+        "embodied-ai"
+      ],
+      "keywords": [
+        "world model",
+        "VLA",
+        "embodied AI",
+        "具身智能"
+      ],
+      "starGrowth": 20,
+      "growthDays": 2,
+      "score": 84.6
+    },
+    {
+      "source": "huggingface",
+      "kind": "dataset",
+      "name": "ArnieRamesh/CounterStrike-Dataset",
+      "url": "https://huggingface.co/datasets/ArnieRamesh/CounterStrike-Dataset",
+      "description": "CounterStrike-25K Anirudhh Ramesh ETH Zürich* *Work done while student at ETH Zürich CounterStrike-25K is a dataset of 25,000+ hours of professional Counter-Strike 2 gameplay across 8 maps with 10 synchronized player views per round. It pairs 720p 32 FPS first-person video and lossless stereo audio with 64 Hz actions, game states, events, 2D bounding boxes, pixel masks, 3D poses, and camera matrices for multi-agent imitation learning",
+      "tags": [
+        "task_categories:reinforcement-learning",
+        "task_categories:image-segmentation",
+        "task_categories:depth-estimation",
+        "task_categories:object-detection",
+        "license:cc-by-nc-4.0",
+        "size_categories:100K<n<1M",
+        "modality:video",
+        "modality:audio",
+        "modality:tabular",
+        "modality:3d",
+        "library:webdataset",
+        "arxiv:2612.01376",
+        "region:us",
+        "video",
+        "audio",
+        "tabular",
+        "3d",
+        "world-models",
+        "counter-strike-2",
+        "cs2",
+        "multi-agent",
+        "gameplay",
+        "webdataset",
+        "video-action",
+        "arxiv:2612.01376"
+      ],
+      "updatedAt": "2026-12-16T07:22:11.000Z",
+      "createdAt": "2026-11-07T10:49:32.000Z",
+      "likes": 530,
+      "downloads": 60009,
+      "trendingScore": 15,
+      "topics": [
+        "world-model"
+      ],
+      "keywords": [
+        "world models"
+      ],
+      "score": 84.5
+    },
+    {
+      "source": "github",
+      "kind": "repository",
+      "name": "vllm-project/vllm-omni",
+      "url": "https://github.com/vllm-project/vllm-omni",
+      "description": "A framework for efficient model inference with omni-modality models",
+      "tags": [
+        "audio-generation",
+        "diffusion",
+        "image-generation",
+        "inference",
+        "model-serving",
+        "multimodal",
+        "pytorch",
+        "transformer",
+        "video-generation",
+        "world-model"
+      ],
+      "updatedAt": "2026-12-16T10:05:33Z",
+      "createdAt": "2025-09-11T00:34:43Z",
+      "stars": 8405,
+      "language": "Python",
+      "topics": [
+        "world-model"
+      ],
+      "keywords": [
+        "world model"
+      ],
+      "starGrowth": 23,
+      "growthDays": 2,
+      "score": 83.9
     },
     {
       "source": "huggingface",
@@ -350,7 +454,7 @@
       ],
       "updatedAt": "2026-12-11T18:44:56.000Z",
       "createdAt": "2026-11-23T10:05:32.000Z",
-      "likes": 116,
+      "likes": 145,
       "downloads": 28517,
       "trendingScore": 10,
       "topics": [
@@ -367,6 +471,36 @@
       "score": 83.7
     },
     {
+      "source": "github",
+      "kind": "repository",
+      "name": "zju3dv/SADL",
+      "url": "https://github.com/zju3dv/SADL",
+      "description": "Official SADL GitHub repository for the paper \"SADL: On the Demand-Supply Geometry of Representation Collapse\". PyTorch code for Supply And Demand Loss in JEPA world models.",
+      "tags": [
+        "jepa",
+        "pytorch",
+        "representation-collapse",
+        "representation-learning",
+        "sadl",
+        "self-supervised-learning",
+        "supply-and-demand-loss",
+        "world-models"
+      ],
+      "updatedAt": "2026-12-15T19:29:07Z",
+      "createdAt": "2026-11-18T21:23:52Z",
+      "stars": 300,
+      "language": "Python",
+      "topics": [
+        "world-model"
+      ],
+      "keywords": [
+        "world models"
+      ],
+      "starGrowth": 150,
+      "growthDays": 2,
+      "score": 83.2
+    },
+    {
       "source": "huggingface",
       "kind": "dataset",
       "name": "nvidia/PhysicalAI-Autonomous-Vehicles",
@@ -378,9 +512,9 @@
       ],
       "updatedAt": "2026-12-09T01:24:16.000Z",
       "createdAt": "2025-05-27T16:29:36.000Z",
-      "likes": 1563,
+      "likes": 1602,
       "downloads": 274529,
-      "trendingScore": 10,
+      "trendingScore": 11,
       "topics": [
         "autonomous-driving",
         "end-to-end-driving"
@@ -390,60 +524,6 @@
         "end-to-end driving"
       ],
       "score": 83.2
-    },
-    {
-      "source": "github",
-      "kind": "repository",
-      "name": "autowarefoundation/autoware",
-      "url": "https://github.com/autowarefoundation/autoware",
-      "description": "Autoware - the world's leading open-source software project for autonomous driving",
-      "tags": [
-        "autonomous-driving",
-        "autonomous-vehicles",
-        "autoware",
-        "ros",
-        "ros2"
-      ],
-      "updatedAt": "2026-12-15T15:29:15Z",
-      "createdAt": "2015-08-24T23:17:57Z",
-      "stars": 12322,
-      "language": "Dockerfile",
-      "topics": [
-        "autonomous-driving"
-      ],
-      "keywords": [
-        "autonomous driving",
-        "autonomous vehicles"
-      ],
-      "starGrowth": 7,
-      "growthDays": 2,
-      "score": 82.8
-    },
-    {
-      "source": "github",
-      "kind": "repository",
-      "name": "datawhalechina/dive-into-embodied-ai",
-      "url": "https://github.com/datawhalechina/dive-into-embodied-ai",
-      "description": "从零到一搭建一台具身智能机器人:深入强化学习、World-Model、VLA 等智能决策方法的工程落地,贯穿仿真环境、控制器、运动规划、感知系统等技能树模块,并在真实项目中跑通\"决策—控制—感知\"完整链路。",
-      "tags": [],
-      "updatedAt": "2026-12-14T17:37:46Z",
-      "createdAt": "2026-04-28T10:23:36Z",
-      "stars": 1067,
-      "language": "Python",
-      "topics": [
-        "world-model",
-        "vla",
-        "embodied-ai"
-      ],
-      "keywords": [
-        "world model",
-        "VLA",
-        "embodied AI",
-        "具身智能"
-      ],
-      "starGrowth": 12,
-      "growthDays": 2,
-      "score": 82.5
     },
     {
       "source": "github",
@@ -464,7 +544,7 @@
       ],
       "updatedAt": "2026-12-14T14:39:40Z",
       "createdAt": "2026-12-08T05:36:00Z",
-      "stars": 262,
+      "stars": 283,
       "language": "Python",
       "topics": [
         "world-model",
@@ -475,85 +555,9 @@
         "world models",
         "embodied AI"
       ],
-      "starGrowth": 39,
+      "starGrowth": 60,
       "growthDays": 2,
-      "score": 81.5
-    },
-    {
-      "source": "github",
-      "kind": "repository",
-      "name": "ApolloAuto/apollo",
-      "url": "https://github.com/ApolloAuto/apollo",
-      "description": "An open autonomous driving platform",
-      "tags": [
-        "apollo",
-        "autonomous-driving",
-        "autonomous-vehicles",
-        "autonomy",
-        "self-driving-car"
-      ],
-      "updatedAt": "2026-12-11T06:33:00Z",
-      "createdAt": "2017-07-04T19:03:31Z",
-      "stars": 26949,
-      "language": "C++",
-      "topics": [
-        "autonomous-driving"
-      ],
-      "keywords": [
-        "autonomous driving",
-        "self-driving",
-        "autonomous vehicles"
-      ],
-      "starGrowth": 3,
-      "growthDays": 2,
-      "score": 81.1
-    },
-    {
-      "source": "huggingface",
-      "kind": "dataset",
-      "name": "ArnieRamesh/CounterStrike-Dataset",
-      "url": "https://huggingface.co/datasets/ArnieRamesh/CounterStrike-Dataset",
-      "description": "CounterStrike-10K Anirudhh Ramesh ETH Zürich* *Work done while student at ETH Zürich A large-scale, 10-POV Counter-Strike 2 gameplay dataset for multi-agent world modeling, action modeling, and 3D scene understanding. Every retained round captures all 10 synchronized player perspectives from professional HLTV matches at 1280×720, 32 FPS with lossless audio, aligned 64 Hz replay controls, player/game states, sparse game events, 2D",
-      "tags": [
-        "task_categories:reinforcement-learning",
-        "task_categories:image-segmentation",
-        "task_categories:depth-estimation",
-        "task_categories:object-detection",
-        "license:cc-by-nc-4.0",
-        "size_categories:100K<n<1M",
-        "modality:video",
-        "modality:audio",
-        "modality:tabular",
-        "modality:3d",
-        "library:webdataset",
-        "arxiv:2612.01376",
-        "region:us",
-        "video",
-        "audio",
-        "tabular",
-        "3d",
-        "world-models",
-        "counter-strike-2",
-        "cs2",
-        "multi-agent",
-        "gameplay",
-        "webdataset",
-        "video-action",
-        "arxiv:2612.01376"
-      ],
-      "updatedAt": "2026-12-03T09:04:53.000Z",
-      "createdAt": "2026-11-07T10:49:32.000Z",
-      "likes": 504,
-      "downloads": 60009,
-      "trendingScore": 19,
-      "topics": [
-        "world-model"
-      ],
-      "keywords": [
-        "world models",
-        "world modeling"
-      ],
-      "score": 81
+      "score": 82.9
     },
     {
       "source": "github",
@@ -579,7 +583,7 @@
       ],
       "updatedAt": "2026-12-15T10:52:07Z",
       "createdAt": "2025-10-03T19:24:00Z",
-      "stars": 1341,
+      "stars": 1344,
       "language": "Python",
       "topics": [
         "autonomous-driving",
@@ -592,9 +596,34 @@
         "autonomous vehicles",
         "end-to-end driving"
       ],
-      "starGrowth": 3,
+      "starGrowth": 6,
       "growthDays": 2,
-      "score": 79.4
+      "score": 80.8
+    },
+    {
+      "source": "github",
+      "kind": "repository",
+      "name": "Tencent/WeMM-Embedding",
+      "url": "https://github.com/Tencent/WeMM-Embedding",
+      "description": "WeMM-Embedding is a family of universal multimodal embedding models by the WeChat Vision Team at Tencent, supporting multimodal understanding and retrieval.",
+      "tags": [
+        "embedding-models",
+        "multimodal",
+        "multimodal-llm"
+      ],
+      "updatedAt": "2026-12-16T07:10:04Z",
+      "createdAt": "2026-08-25T02:46:10Z",
+      "stars": 1971,
+      "language": "Python",
+      "topics": [
+        "multimodal-llm"
+      ],
+      "keywords": [
+        "multimodal LLM"
+      ],
+      "starGrowth": 14,
+      "growthDays": 2,
+      "score": 78.9
     },
     {
       "source": "huggingface",
@@ -612,7 +641,7 @@
       ],
       "updatedAt": "2026-12-09T18:39:55.000Z",
       "createdAt": "2026-06-03T13:31:14.000Z",
-      "likes": 130,
+      "likes": 131,
       "downloads": 1271690,
       "trendingScore": 9,
       "topics": [
@@ -621,32 +650,7 @@
       "keywords": [
         "Qwen3-VL"
       ],
-      "score": 76.8
-    },
-    {
-      "source": "github",
-      "kind": "repository",
-      "name": "Tencent/WeMM-Embedding",
-      "url": "https://github.com/Tencent/WeMM-Embedding",
-      "description": "WeMM-Embedding is a family of universal multimodal embedding models by the WeChat Vision Team at Tencent, supporting multimodal understanding and retrieval.",
-      "tags": [
-        "embedding-models",
-        "multimodal",
-        "multimodal-llm"
-      ],
-      "updatedAt": "2026-12-12T07:49:12Z",
-      "createdAt": "2026-08-25T02:46:10Z",
-      "stars": 1965,
-      "language": "Python",
-      "topics": [
-        "multimodal-llm"
-      ],
-      "keywords": [
-        "multimodal LLM"
-      ],
-      "starGrowth": 8,
-      "growthDays": 2,
-      "score": 75.2
+      "score": 76.5
     },
     {
       "source": "huggingface",
@@ -677,9 +681,9 @@
       ],
       "updatedAt": "2026-12-15T00:44:19.000Z",
       "createdAt": "2026-11-20T00:09:38.000Z",
-      "likes": 5,
+      "likes": 8,
       "downloads": 266,
-      "trendingScore": 5,
+      "trendingScore": 8,
       "topics": [
         "autonomous-driving",
         "end-to-end-driving",
@@ -691,7 +695,7 @@
         "Alpamayo",
         "vision language action"
       ],
-      "score": 74.3
+      "score": 76.3
     },
     {
       "source": "huggingface",
@@ -726,7 +730,7 @@
         "autonomous vehicles",
         "Alpamayo"
       ],
-      "score": 73.9
+      "score": 73.6
     },
     {
       "source": "huggingface",
@@ -760,7 +764,32 @@
         "autonomous vehicles",
         "Alpamayo"
       ],
-      "score": 73.9
+      "score": 73.6
+    },
+    {
+      "source": "huggingface",
+      "kind": "space",
+      "name": "lerobot/robot-learning-tutorial",
+      "url": "https://huggingface.co/spaces/lerobot/robot-learning-tutorial",
+      "description": "Robot Learning: A Tutorial",
+      "tags": [
+        "docker",
+        "research-article-template",
+        "research paper",
+        "scientific paper",
+        "region:us"
+      ],
+      "updatedAt": "2026-12-15T10:59:14.000Z",
+      "createdAt": "2025-09-17T12:43:09.000Z",
+      "likes": 577,
+      "trendingScore": 3,
+      "topics": [
+        "embodied-ai"
+      ],
+      "keywords": [
+        "robot learning"
+      ],
+      "score": 70.4
     },
     {
       "source": "huggingface",
@@ -784,9 +813,9 @@
       ],
       "updatedAt": "2026-12-03T00:59:17.000Z",
       "createdAt": "2026-11-30T17:35:42.000Z",
-      "likes": 81,
+      "likes": 82,
       "downloads": 2158,
-      "trendingScore": 8,
+      "trendingScore": 5,
       "topics": [
         "autonomous-driving",
         "end-to-end-driving",
@@ -796,32 +825,7 @@
         "Alpamayo",
         "vision language action"
       ],
-      "score": 72
-    },
-    {
-      "source": "huggingface",
-      "kind": "space",
-      "name": "lerobot/robot-learning-tutorial",
-      "url": "https://huggingface.co/spaces/lerobot/robot-learning-tutorial",
-      "description": "Robot Learning: A Tutorial",
-      "tags": [
-        "docker",
-        "research-article-template",
-        "research paper",
-        "scientific paper",
-        "region:us"
-      ],
-      "updatedAt": "2026-12-15T10:59:14.000Z",
-      "createdAt": "2025-09-17T12:43:09.000Z",
-      "likes": 577,
-      "trendingScore": 4,
-      "topics": [
-        "embodied-ai"
-      ],
-      "keywords": [
-        "robot learning"
-      ],
-      "score": 71.8
+      "score": 70.1
     },
     {
       "source": "huggingface",
@@ -855,7 +859,7 @@
       "keywords": [
         "LLaVA"
       ],
-      "score": 69.7
+      "score": 69.3
     },
     {
       "source": "huggingface",
@@ -901,7 +905,7 @@
       "keywords": [
         "Qwen3-VL"
       ],
-      "score": 68.9
+      "score": 68.5
     }
   ],
   "githubBaseline": {
@@ -1251,26 +1255,26 @@
     }
   },
   "githubObservations": {
-    "atsushisakai/pythonrobotics": 31125,
-    "apolloauto/apollo": 26949,
-    "carla-simulator/carla": 14828,
-    "autowarefoundation/autoware": 12322,
-    "farama-foundation/highwayenv": 3357,
-    "lmd0311/awesome-world-model": 2310,
-    "mrpt/mrpt": 2183,
+    "atsushisakai/pythonrobotics": 31128,
+    "apolloauto/apollo": 26950,
+    "carla-simulator/carla": 14836,
+    "autowarefoundation/autoware": 12321,
+    "farama-foundation/highwayenv": 3358,
+    "lmd0311/awesome-world-model": 2311,
+    "mrpt/mrpt": 2184,
     "leofan90/awesome-world-models": 2075,
     "shisatoyano/autonomousvehiclecontrolbeginnersguide": 1985,
     "autowarefoundation/autoware_universe": 1843,
     "szenergy/awesome-lidar": 1391,
-    "nvlabs/alpasim": 1341,
+    "nvlabs/alpasim": 1344,
     "hanruihua/ir-sim": 1253,
     "eclipse-ecal/ecal": 1067,
     "worldbench/awesome-3d-4d-world-models": 1038,
     "sjtuyinjie/ultra-fusion": 944,
-    "autowarefoundation/vision_pilot": 941,
-    "openhutb/hutb": 860,
+    "autowarefoundation/vision_pilot": 943,
+    "openhutb/hutb": 862,
     "gotonote/autopilot-notes": 857,
-    "autowarefoundation/awsim": 772,
+    "autowarefoundation/awsim": 773,
     "daohu527/awesome-self-driving-car": 749,
     "xiaomi-research/recogdrive": 645,
     "little-podi/collaborative_perception": 642,
@@ -1281,9 +1285,9 @@
     "georghess/neurad-studio": 515,
     "tencent/tad_sim": 470,
     "usdot-fhwa-stol/carma-platform": 443,
-    "ss47816/lidar_obstacle_detector": 430,
+    "ss47816/lidar_obstacle_detector": 431,
     "kesai-labs/py123d": 426,
-    "beamng/beamngpy": 409,
+    "beamng/beamngpy": 410,
     "nvlabs/physical_ai_av": 388,
     "ucd-dare/cardreamer": 386,
     "jkk-research/urban_road_filter": 358,
@@ -1291,47 +1295,47 @@
     "tier4/calibrationtools": 296,
     "woodoxen/tactics2d": 290,
     "nvidia/asset-harvester": 287,
-    "nvidia/cosmos": 12616,
-    "nvlabs/sana": 10039,
-    "vllm-project/vllm-omni": 8388,
-    "deeplethe/utopia": 8116,
-    "lightly-ai/lightly": 3843,
-    "knightnemo/awesome-world-models": 3563,
-    "skyworkai/matrix-game": 3057,
-    "nvlabs/longlive": 2978,
+    "nvidia/cosmos": 12620,
+    "nvlabs/sana": 10041,
+    "vllm-project/vllm-omni": 8405,
+    "deeplethe/utopia": 8122,
+    "lightly-ai/lightly": 3844,
+    "knightnemo/awesome-world-models": 3562,
+    "skyworkai/matrix-game": 3058,
+    "nvlabs/longlive": 2979,
     "dexmal/opendm": 2644,
-    "hybridrobotics/supermimic": 2399,
-    "pku-yuangroup/helios": 2308,
-    "thinklab-sjtu/bench2drive": 1988,
-    "tencent-hunyuan/hy-worldplay": 1648,
+    "hybridrobotics/supermimic": 2404,
+    "pku-yuangroup/helios": 2310,
+    "thinklab-sjtu/bench2drive": 1989,
+    "tencent-hunyuan/hy-worldplay": 1649,
     "tencent-hunyuan/hunyuanworld-voyager": 1618,
-    "yuan-manx/ai-game-devtools": 1423,
-    "nvidia-cosmos/cosmos-predict2.5": 1410,
+    "yuan-manx/ai-game-devtools": 1432,
+    "nvidia-cosmos/cosmos-predict2.5": 1411,
     "inclusionai/aworld": 1250,
     "tencent-hunyuan/hunyuanworld-mirror": 1247,
     "beingbeyond/being-h": 1159,
-    "dravenalg/awesome-rua-vla-wam": 1101,
-    "datawhalechina/dive-into-embodied-ai": 1067,
+    "dravenalg/awesome-rua-vla-wam": 1102,
+    "datawhalechina/dive-into-embodied-ai": 1075,
     "thu-ml/causal-forcing": 1048,
     "nicklashansen/tdmpc2": 1020,
-    "shengshu-ai/motus2": 1000,
+    "shengshu-ai/motus2": 1016,
     "alayalab/evoke": 995,
-    "junchao-cs/solarwm": 912,
+    "junchao-cs/solarwm": 913,
     "hustvl/rad": 280,
-    "kesai-labs/lead": 252,
-    "autowarefoundation/auto_e2e": 246,
+    "kesai-labs/lead": 253,
+    "autowarefoundation/auto_e2e": 247,
     "linhanwang/drive-jepa": 213,
     "nvlabs/alpagym": 182,
     "xiaomiautol3/drivezero": 156,
     "logosintelligencelab/bridgead": 112,
     "logosintelligencelab/veteranad": 92,
-    "haoranzhuexplorer/ad-e2e-jepa": 83,
+    "haoranzhuexplorer/ad-e2e-jepa": 84,
     "logosintelligencelab/seerdrive": 80,
     "kesai-labs/py123d_garage": 78,
+    "afari-research/loopdrive": 65,
     "montrealrobotics/gigapixel": 65,
-    "afari-research/loopdrive": 64,
     "vail-ucla/bridgesim": 58,
-    "opendrivelab/vira": 40,
+    "opendrivelab/vira": 41,
     "ash-2046/suv": 34,
     "zihaosheng/explorevla": 32,
     "stepankonev/standarde2e": 31,
@@ -1340,7 +1344,6 @@
     "vail-ucla/dreamstream": 18,
     "imanolgo/emma-vlm": 14,
     "driversi/driversi": 11,
-    "sontran0118/end-to-end-self-driving": 8,
     "zizizi-hao/negwam": 8,
     "mgagvani/mech-interp-e2e-driving": 6,
     "jinchan9/planwam": 6,
@@ -1352,24 +1355,25 @@
     "yvesmg1/keyecar-pi": 4,
     "namduhus/self-driving-bike": 3,
     "williamxuanyu/hybriddrivevla": 3,
-    "starvla/starvla": 4045,
+    "nova-chen151/vast-sim": 3,
+    "starvla/starvla": 4046,
     "dexmal/dexbotic": 3084,
-    "rainbowluocs/gamer": 1733,
+    "rainbowluocs/gamer": 1735,
     "robbyant/lingbot-vla-v2": 1164,
     "sou350121/vla-handbook": 822,
     "robocurve/inspect-robots": 806,
-    "jushengzhang/robot-weight-debugging": 774,
-    "2toinf/x-vla": 767,
+    "jushengzhang/robot-weight-debugging": 797,
+    "2toinf/x-vla": 769,
     "h-embodvis/turbovla": 735,
     "jiaaqiliu/awesome-vla-robotics": 506,
-    "dagroup-pku/pyrua-lean": 479,
+    "dagroup-pku/pyrua-lean": 506,
     "openmoss/easywam": 406,
     "hzxie/dynamicvla": 385,
     "mint-sjtu/evo-1": 384,
-    "nvlabs/alpamayo-recipes": 270,
-    "embodied-dobot/dobot-nexus": 266,
+    "embodied-dobot/dobot-nexus": 278,
+    "nvlabs/alpamayo-recipes": 272,
     "wadekeith/awesome-embodied-ai": 260,
-    "general-sequences/sequence-ai": 232,
+    "general-sequences/sequence-ai": 240,
     "strands-labs/robots": 231,
     "bridgevla/bridgevla": 231,
     "jethrojames/awesome-robots-icl": 225,
@@ -1382,22 +1386,22 @@
     "robotcontrolstack/robot-control-stack": 174,
     "tingdeliu/tingdeliu.github.io": 168,
     "x-zheng16/awesome-embodied-ai-safety": 168,
+    "inspatio/inspatio-r2s2r": 156,
     "thu-rcsct/vlsa-aegis": 146,
-    "nvlabs/alpamayo2-edge": 136,
-    "radixrootmind/radixquantvla": 135,
-    "tuotuolyu/fpo": 134,
-    "harvard-edge/cs249r_book": 30484,
-    "genesis-embodied-ai/genesis-world": 30437,
-    "tianxingchen/embodied-ai-guide": 17234,
-    "rlinf/rlinf": 5816,
-    "dimensionalos/dimos": 4854,
-    "datawhalechina/every-embodied": 4768,
+    "radixrootmind/radixquantvla": 143,
+    "nvlabs/alpamayo2-edge": 138,
+    "harvard-edge/cs249r_book": 30497,
+    "genesis-embodied-ai/genesis-world": 30444,
+    "tianxingchen/embodied-ai-guide": 17243,
+    "rlinf/rlinf": 5819,
+    "dimensionalos/dimos": 4858,
+    "datawhalechina/every-embodied": 4782,
     "dora-rs/dora": 4134,
     "huangjunsen0406/py-xiaozhi": 3581,
-    "octoday-hub/embodied-ai": 3315,
-    "robotwin-platform/robotwin": 3129,
-    "phyagentos/phyagentos-core": 2977,
-    "unrealcv/unrealcv": 2233,
+    "octoday-hub/embodied-ai": 3319,
+    "robotwin-platform/robotwin": 3130,
+    "phyagentos/phyagentos-core": 2980,
+    "unrealcv/unrealcv": 2234,
     "hcplab-sysu/embodied_ai_paper_list": 2202,
     "zchoi/awesome-embodied-robotics-and-agent": 1938,
     "stanfordvl/behavior-1k": 1831,
@@ -1407,27 +1411,27 @@
     "haosulab/sapien": 886,
     "fluxvla/fluxvla": 815,
     "terminators2025/realmirror": 781,
-    "cobanov/awesome-fly": 768,
-    "realxiaoze/humanoid-motion-intelligence": 736,
+    "cobanov/awesome-fly": 767,
+    "realxiaoze/humanoid-motion-intelligence": 737,
     "muellerberndt/cadence": 669,
-    "xpolicylab/xpolicylab": 647,
+    "xpolicylab/xpolicylab": 648,
     "robotecai/rai": 639,
     "spear-sim/spear": 627,
+    "autonomous-ai/physical-ai": 614,
     "mll-lab-nu/vagen": 532,
-    "luohongk/embodied-ai-daily": 525,
-    "eust-w/opengeniemaster": 506,
-    "tencent/wemm-embedding": 1965,
-    "ubiquitouslearning/mllm": 1654,
+    "luohongk/embodied-ai-daily": 526,
+    "tencent/wemm-embedding": 1971,
+    "ubiquitouslearning/mllm": 1655,
     "npc-worldwide/npcpy": 1539,
-    "gokayfem/awesome-vlm-architectures": 1379,
+    "gokayfem/awesome-vlm-architectures": 1381,
     "yingqinghe/awesome-llms-meet-multimodal-generation": 551,
     "swordlidev/efficient-multimodal-llms-survey": 389,
-    "tencent/wemm-video": 323,
-    "xjywhu/awesome-multimodal-llm-for-code": 294,
+    "tencent/wemm-video": 327,
+    "xjywhu/awesome-multimodal-llm-for-code": 295,
     "idwts/crayotter": 255,
     "v-modal/vmodal_sdk_robotics": 244,
     "tencentarc/timelens": 190,
-    "idjqhs/gemini-pro-engine": 173,
+    "idjqhs/gemini-pro-engine": 174,
     "swordlidev/evaluation-multimodal-llms-survey": 161,
     "the-martyr/awesome-multimodal-reasoning": 111,
     "nvidia/sports-intelligence-playbooks": 101,
@@ -1440,17 +1444,17 @@
     "novaglow646/llm-mllm-paper-list": 65,
     "ai9stars/xlrs-bench": 65,
     "wimi321/goagent": 63,
-    "niconielsen32/open-reality-view": 218,
-    "garfield-kh/proxyverse-15k": 45,
+    "niconielsen32/open-reality-view": 219,
+    "garfield-kh/proxyverse-15k": 46,
     "nightrome/spindle-lidar": 24,
     "perfectxu88/pad": 15,
+    "nvidia/halos-safe": 15,
     "waleedsworld/open-revisualizer": 14,
     "wangzian828/persistworld": 14,
-    "nvidia/halos-safe": 14,
+    "valeoai/reins": 13,
+    "valeoai/joli": 13,
     "airlee-dev/fsv": 12,
     "valeoai/argus": 11,
-    "valeoai/joli": 11,
-    "valeoai/reins": 8,
     "marioce27/perception-slam-pipeline": 8,
     "sachink1729/nfsmw-rl-autodrive": 8,
     "azet-llc/realview": 8,
@@ -1459,12 +1463,11 @@
     "jupwalker/streamocc": 6,
     "bonjour-npy/a2cflow": 5,
     "ftcerror24501/autohive": 4,
-    "krunalvaghela1262-eng/sedrica-autonomous-driving": 3,
-    "nova-chen151/vast-sim": 3,
     "moyangsensei/fastworld": 3,
     "ranajahanzaib/traffic-conflicts": 3,
     "tsinghua-mars-lab/agenticdrive": 3,
     "kongwoang/dgsp": 3,
+    "fobaty/xbot": 3,
     "motionfield/awesome-physical-ai-for-autonomous-driving": 2,
     "patrick-sch03/2026-auto-race": 2,
     "hkust-aerial-robotics/csmapping": 2,
@@ -1475,34 +1478,33 @@
     "binayksingh/does-action-matter": 2,
     "dae-wzs2004/world-model-multimodal-data-platform": 2,
     "curryqka/priormotion": 2,
+    "rkparikh77/mini-autopilot": 2,
     "curryqka/lego-motion": 2,
     "patrickstarl/kartbridge-zeroshot": 2,
-    "jasong98/reality-view-zero": 2,
-    "happyfox001/cleanjepa": 612,
-    "lynnreal-ai/lynnreal": 353,
-    "masslab-sii/worldaakit": 262,
-    "zju3dv/sadl": 261,
-    "egeozin/open-scenes": 248,
-    "yuhangdai427/nopeworld": 198,
-    "bincver/nostos": 169,
-    "naver-ai/seoul-world-model-2": 164,
-    "tencentarc/worldrender": 147,
+    "happyfox001/cleanjepa": 642,
+    "zju3dv/sadl": 300,
+    "masslab-sii/worldaakit": 283,
+    "egeozin/open-scenes": 250,
+    "yuhangdai427/nopeworld": 206,
+    "bincver/nostos": 171,
+    "naver-ai/seoul-world-model-2": 165,
+    "tencentarc/worldrender": 150,
+    "dynamicro-era/era-hand-manipulation": 138,
     "chenyizhi123/zeta0": 128,
-    "dynamicro-era/era-hand-manipulation": 117,
+    "fan-ziqi/anymotion": 109,
     "ritaxavier765-prog/coregold-usdt-vcc-amd-fei-fei-li-world-model-atlas-3d-gpu-billing-guide": 77,
-    "kairos-agi/kairos32": 72,
-    "real2simhub/awesome-real2sim": 66,
-    "zhaorw02/dexwam": 57,
+    "kairos-agi/kairos32": 73,
+    "real2simhub/awesome-real2sim": 68,
+    "zhaorw02/dexwam": 65,
+    "tencentarc/jit-world": 56,
     "celveen/se-jepa": 52,
     "kj-chen666/awesome-code-world-models": 49,
     "plantpotatoonmoon/twopass": 46,
     "roboticsresearchhubvn/instantacp": 37,
     "showlab/o2laf": 34,
     "sailab-ai/nablapo": 34,
-    "air23zj/macmimic": 33,
     "roboticsresearchhubvn/blinkreactor": 32,
     "hebing-sjtu/gamewm": 30,
-    "vittoriopastore/m1mic-mlx": 30,
     "rainyrobo/sego-wam": 29,
     "lensfa-lzd/pacr": 1,
     "jadxv/beampilot-self-driving": 1,
@@ -1511,15 +1513,13 @@
     "sidhant2408/selfdriveproject": 1,
     "f4w4z/drivesim": 1,
     "vaarshik6666/st-p3-vad-uniad-comparison": 1,
-    "rkparikh77/mini-autopilot": 1,
-    "inspatio/inspatio-r2s2r": 124,
-    "insync-robotics/insync": 123,
-    "galaxyxora-cloud/awesome-embodied-ai-research-groups": 55,
+    "insync-robotics/insync": 126,
+    "galaxyxora-cloud/awesome-embodied-ai-research-groups": 60,
     "frontier-ai-next/espada": 40,
     "nvlabs/alpamayo2-edge-robotics": 34,
     "weiyu0726/midivla": 29,
+    "deep-efficiency-ntu/loopq": 26,
     "starsholic/aerorsi": 25,
-    "deep-efficiency-ntu/loopq": 24,
     "blue0w/vla-step-by-step": 24,
     "kingzein/weavevla": 14,
     "illimit3/stage-robotics": 13,
@@ -1531,9 +1531,9 @@
     "liuxjerry/awesome-frontier-models-as-robot-policies": 8,
     "lisavilalee/tacinno": 7,
     "x1agu/vvla": 7,
-    "emerge-policy/emerge-harness": 5,
+    "emerge-policy/emerge-harness": 6,
+    "enkerewpo/embodiedosworld": 6,
     "hly000/gr00t-bonsai": 5,
-    "enkerewpo/embodiedosworld": 5,
     "zhudongwork/gr-sac": 4,
     "adaptive-vla-reasoning/adaptive-vla-reasoning": 4,
     "humanoidintelligence/hitool": 4,
@@ -1548,38 +1548,39 @@
     "dowon-study/recovering-latent-capability-in-frozen-vision-language-action-policies-via-test-time-verification": 2,
     "zh-xinyu/robomopd": 2,
     "dreamkeeperhu/pass-critic": 2,
-    "mirros-lab/embodiverse": 319,
-    "om-ai-lab/vlx-decide": 260,
+    "mirros-lab/embodiverse": 335,
+    "om-ai-lab/vlx-decide": 277,
     "ianhequn/agent-home-robot-hub": 198,
-    "molinx-ai/neso": 157,
+    "molinx-ai/neso": 159,
+    "agentexams/olympicbench": 113,
     "luban-agents/luban": 109,
     "agentic-intelligence-lab/cleanrua": 98,
-    "agentexams/olympicbench": 96,
-    "qzhou711/robodaily": 90,
-    "kaname-madoka18/mobilerua": 52,
+    "qzhou711/robodaily": 93,
+    "lambdahumanoid/awesome-skydive-robotics": 76,
+    "kaname-madoka18/mobilerua": 56,
     "datawhalechina/agentic-robotics": 41,
     "humanoiddojo/humanoiddojo-benchmark": 40,
     "weiwoking/lingxi-rehab-agent": 39,
     "duort-project/duort": 34,
-    "tencent-hunyuan/hy-embodied-apexio-1.0": 31,
+    "tencent-hunyuan/hy-embodied-apexio-1.0": 33,
+    "hiwonder/wonderduck": 27,
     "xyangzhou/worldleague": 27,
-    "hiwonder/wonderduck": 26,
     "shamanneo/prospace": 26,
     "shengshu-ai/motubrain-2.0-audition": 23,
     "allenreder/evicraft": 22,
     "roban-ai/levels-of-embodied-intelligence": 18,
     "lvultimatefun/ddbr": 18,
     "erliangao88-alt/new-photographs-familiar-destinations": 17,
-    "lambdahumanoid/awesome-skydive-robotics": 16,
-    "robbyant-research/vr4wam": 15,
-    "nju-soarlab/oh-my-beni": 15,
-    "2033672081-glitch/notelens": 55,
+    "robbyant-research/vr4wam": 16,
+    "nju-soarlab/oh-my-beni": 16,
+    "2033672081-glitch/notelens": 58,
     "shuyansy/tgr-reliance": 54,
     "suzukitakeko/omnikey": 18,
     "chanseul01/asterism": 16,
+    "phy17/robosky": 14,
+    "nanless/omni-language-model-tutorial": 4,
     "aimagelab/james": 3,
     "openraiser/coplayer": 3,
-    "nanless/omni-language-model-tutorial": 3,
     "suspiciousdevstew-web/gradeforge": 3,
     "trikim5/financial-multimodal-table-qa": 2,
     "shz1073-code/vllm-multimodal-drift-lab": 2,
